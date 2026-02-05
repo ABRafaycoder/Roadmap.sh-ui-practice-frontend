@@ -344,73 +344,7 @@ body {
     font-weight: 500;
     cursor: pointer;
 }
-.community-section {
-    background: #ffffff;
-    padding: 100px 0;
-    text-align: center;
-    color: #000;
-}
 
-.community-desc {
-    color: #64748b;
-    max-width: 600px;
-    margin: 0 auto 50px;
-    line-height: 1.5;
-}
-
-.stats-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
-}
-
-.stat-card {
-    border: 1px solid #e2e8f0;
-    padding: 40px 20px;
-    border-radius: 12px;
-    text-align: center;
-}
-
-.s-badge {
-    font-size: 11px;
-    font-weight: 700;
-    padding: 4px 10px;
-    border-radius: 4px;
-    color: #fff;
-    display: inline-block;
-    margin-bottom: 15px;
-}
-
-.b-blue { background: #3b82f6; }
-.b-cyan { background: #06b6d4; }
-.b-indigo { background: #6366f1; }
-
-.stat-card h3 {
-    font-size: 3rem;
-    font-weight: 800;
-    margin-bottom: 5px;
-}
-
-.stat-card p {
-    color: #64748b;
-    font-weight: 500;
-    margin-bottom: 20px;
-}
-
-.stat-btn {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #000;
-    background: #fff;
-    border-radius: 8px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.stat-btn:hover {
-    background: #f8fafc;
-}
 .main-footer {
     background: #030712;
     color: #94a3b8;  
