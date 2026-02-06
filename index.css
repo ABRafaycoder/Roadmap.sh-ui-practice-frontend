@@ -142,7 +142,6 @@ body {
     padding: 4px 14px;
     border-radius: 20px;
     font-size: 0.75rem;
-    color: var(--text-muted);
 }
 
 .roadmap-grid {
