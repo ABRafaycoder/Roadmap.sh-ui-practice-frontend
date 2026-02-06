@@ -344,6 +344,7 @@ body {
     font-weight: 500;
     cursor: pointer;
 }
+<<<<<<< HEAD
 /* .community-section {
     background: #ffffff;
     padding: 100px 0;
@@ -411,6 +412,9 @@ body {
 .stat-btn:hover {
     background: #f8fafc; */
 }
+=======
+
+>>>>>>> 1b838c574c1ba7c96e6733ba80ed4959c7707b8f
 .main-footer {
     background: #030712;
     color: #94a3b8;  
