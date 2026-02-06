@@ -344,7 +344,7 @@ body {
     font-weight: 500;
     cursor: pointer;
 }
-.community-section {
+/* .community-section {
     background: #ffffff;
     padding: 100px 0;
     text-align: center;
@@ -379,13 +379,13 @@ body {
     color: #fff;
     display: inline-block;
     margin-bottom: 15px;
-}
+} */
 
 .b-blue { background: #3b82f6; }
 .b-cyan { background: #06b6d4; }
 .b-indigo { background: #6366f1; }
 
-.stat-card h3 {
+/* .stat-card h3 {
     font-size: 3rem;
     font-weight: 800;
     margin-bottom: 5px;
@@ -409,7 +409,7 @@ body {
 }
 
 .stat-btn:hover {
-    background: #f8fafc;
+    background: #f8fafc; */
 }
 .main-footer {
     background: #030712;
