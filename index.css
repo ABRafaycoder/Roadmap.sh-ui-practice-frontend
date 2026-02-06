@@ -1,19 +1,26 @@
-
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', sans-serif
+}
+
+:root {
+    --bg-dark: #030712;
+    --card-bg: #0b1120;
+    --border-color: #1e293b;
+    --text-muted: #94a3b8;
+    --text-bright: #f8fafc;
+    --primary-blue: #2563eb;
+    --pro-yellow: #facc15;
 }
 
 body {
     background-color: var(--bg-dark);
     color: var(--text-bright);
-    overflow-x: hidden;
+    overflow-x: hidden
 }
 
-/* --- Navigation --- */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -26,7 +33,7 @@ body {
 .nav-left {
     display: flex;
     align-items: center;
-    gap: 1.5rem;
+    gap: 1.5rem
 }
 
 .logo-box {
@@ -47,16 +54,22 @@ body {
 
 .nav-item {
     cursor: pointer;
-    transition: color 0.2s;
+    transition: color 0.2s
 }
 
-.nav-item:hover { color: #fff; }
+.nav-item:hover {
+    color: #fff
+}
 
-.chevron { font-size: 0.6rem; margin-left: 4px; opacity: 0.7; }
+.chevron {
+    font-size: 0.6rem;
+    margin-left: 4px;
+    opacity: 0.7
+}
 
 .upgrade-pro {
     color: var(--pro-yellow);
-    font-weight: 600;
+    font-weight: 600
 }
 
 .signup-btn {
@@ -70,19 +83,20 @@ body {
     margin-left: 15px;
 }
 
+/* MOBILE  BUTTON */
 .hamburger {
     display: none;
     flex-direction: column;
     gap: 5px;
     background: transparent;
     border: none;
-    cursor: pointer;
+    cursor: pointer
 }
 
 .hamburger span {
     width: 25px;
     height: 2px;
-    background: white;
+    background: white
 }
 
 .container {
@@ -108,15 +122,8 @@ body {
     margin: 0 auto 60px auto;
 }
 
-.description strong { color: #fff; }
-:root {
-    --bg-dark: #030712;
-    --card-bg: #0b1120;
-    --border-color: #1e293b;
-    --text-muted: #94a3b8;
-    --text-bright: #f8fafc;
-    --primary-blue: #2563eb;
-    --pro-yellow: #facc15;
+.description strong {
+    color: #fff
 }
 
 .section-divider {
@@ -138,7 +145,6 @@ body {
     color: var(--text-muted);
 }
 
-
 .roadmap-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -159,23 +165,26 @@ body {
 
 .card:hover {
     background-color: #1e293b;
-    border-color: #334155;
+    border-color: #334155
 }
 
 .icon-bookmark {
     color: var(--text-muted);
-    opacity: 0.4;
+    opacity: 0.4
 }
 
 .create-btn {
     border: 1px dashed var(--border-color);
     justify-content: center;
-    color: #64748b;
+    color: #64748b
 }
 
 
 @media (max-width: 768px) {
-    .hamburger { display: flex; }
+    .hamburger {
+        display: flex
+    }
+
     .nav-links {
         display: none;
         position: absolute;
@@ -185,34 +194,39 @@ body {
         background: var(--bg-dark);
         flex-direction: column;
         padding: 20px;
-        border-bottom: 1px solid var(--border-color);
+        border-bottom: 1px solid var(--border-color)
     }
-    .nav-links.active { display: flex; }
-    .gradient-text { font-size: 2.5rem; }
+
+    .nav-links.active {
+        display: flex
+    }
+
+    .gradient-text {
+        font-size: 2.5rem
+    }
 }
 
 .light-section {
     background-color: #ffffff;
     color: #1a1a1a;
-    padding: 80px 20px;
+    padding: 80px 20px
 }
 
 .container-narrow {
     max-width: 800px;
     margin: 0 auto;
-    text-align: center;
+    text-align: center
 }
 
 .section-title {
     font-size: 2rem;
     font-weight: 800;
-    margin-bottom: 30px;
+    margin-bottom: 30px
 }
-
 
 .guides-list {
     text-align: left;
-    margin-bottom: 30px;
+    margin-bottom: 30px
 }
 
 .guide-item {
@@ -221,21 +235,23 @@ body {
     align-items: center;
     padding: 12px 0;
     border-bottom: 1px solid #f0f0f0;
-    font-size: 0.9rem;
+    font-size: 0.9rem
 }
 
 .guide-info {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 10px
 }
 
 .guide-text {
     color: #4b5563;
-    cursor: pointer;
+    cursor: pointer
 }
 
-.guide-text:hover { color: #000; }
+.guide-text:hover {
+    color: #000
+}
 
 .badge-new {
     background-color: #dcfce7;
@@ -243,12 +259,12 @@ body {
     font-size: 10px;
     font-weight: 700;
     padding: 2px 6px;
-    border-radius: 4px;
+    border-radius: 4px
 }
 
 .type-label {
     color: #9ca3af;
-    font-size: 0.75rem;
+    font-size: 0.75rem
 }
 
 .view-all-btn {
@@ -264,43 +280,43 @@ body {
 .spacer {
     margin: 80px 0;
     border: 0;
-    border-top: 1px solid #f0f0f0;
+    border-top: 1px solid #f0f0f0
 }
-
 
 .maintained-header .sub-text {
     color: #6b7280;
-    margin-bottom: 40px;
+    margin-bottom: 40px
 }
 
+/* TIMELINE KA JUGAR */
 .timeline {
     position: relative;
     max-width: 500px;
-    margin: 0 auto 50px auto;
+    margin: 0 auto 50px auto
 }
 
 .timeline::before {
     content: '';
     position: absolute;
-    left: 100px; /* Aligned with the dots */
+    left: 100px;
     top: 0;
     bottom: 0;
     width: 2px;
-    background: #e5e7eb;
+    background: #e5e7eb
 }
 
 .timeline-item {
     display: flex;
     align-items: center;
     margin-bottom: 20px;
-    position: relative;
+    position: relative
 }
 
 .date {
     width: 80px;
     text-align: right;
     font-size: 0.8rem;
-    color: #9ca3af;
+    color: #9ca3af
 }
 
 .dot {
@@ -309,7 +325,7 @@ body {
     background: #cbd5e1;
     border-radius: 50%;
     margin: 0 15px;
-    z-index: 1;
+    z-index: 1
 }
 
 .content {
@@ -317,12 +333,13 @@ body {
     text-align: left;
     font-size: 0.9rem;
     color: #374151;
-    font-weight: 500;
+    font-weight: 500
 }
+
 .footer-buttons {
     display: flex;
     justify-content: center;
-    gap: 15px;
+    gap: 15px
 }
 
 .btn-dark {
@@ -332,7 +349,7 @@ body {
     border-radius: 20px;
     border: none;
     font-weight: 600;
-    cursor: pointer;
+    cursor: pointer
 }
 
 .btn-outline {
@@ -342,83 +359,15 @@ body {
     border-radius: 20px;
     color: #374151;
     font-weight: 500;
-    cursor: pointer;
-}
-<<<<<<< HEAD
-/* .community-section {
-    background: #ffffff;
-    padding: 100px 0;
-    text-align: center;
-    color: #000;
+    cursor: pointer
 }
 
-.community-desc {
-    color: #64748b;
-    max-width: 600px;
-    margin: 0 auto 50px;
-    line-height: 1.5;
-}
 
-.stats-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
-}
-
-.stat-card {
-    border: 1px solid #e2e8f0;
-    padding: 40px 20px;
-    border-radius: 12px;
-    text-align: center;
-}
-
-.s-badge {
-    font-size: 11px;
-    font-weight: 700;
-    padding: 4px 10px;
-    border-radius: 4px;
-    color: #fff;
-    display: inline-block;
-    margin-bottom: 15px;
-} */
-
-.b-blue { background: #3b82f6; }
-.b-cyan { background: #06b6d4; }
-.b-indigo { background: #6366f1; }
-
-/* .stat-card h3 {
-    font-size: 3rem;
-    font-weight: 800;
-    margin-bottom: 5px;
-}
-
-.stat-card p {
-    color: #64748b;
-    font-weight: 500;
-    margin-bottom: 20px;
-}
-
-.stat-btn {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #000;
-    background: #fff;
-    border-radius: 8px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s;
-}
-
-.stat-btn:hover {
-    background: #f8fafc; */
-}
-=======
-
->>>>>>> 1b838c574c1ba7c96e6733ba80ed4959c7707b8f
 .main-footer {
     background: #030712;
-    color: #94a3b8;  
+    color: #94a3b8;
     font-size: 0.85rem;
+    padding: 40px 0;
 }
 
 .footer-top-links {
@@ -426,7 +375,7 @@ body {
     justify-content: center;
     gap: 30px;
     margin-bottom: 60px;
-    font-weight: 500;
+    font-weight: 500
 }
 
 .footer-bottom-grid {
@@ -434,33 +383,39 @@ body {
     grid-template-columns: 1fr 1fr;
     gap: 10px;
     border-top: 1px solid #1e293b;
-    padding-top: 40px;
+    padding-top: 40px
 }
 
 .footer-brand {
     color: #fff;
     margin-bottom: 15px;
-    font-size: 1.1rem;
+    font-size: 1.1rem
 }
 
-.blue-link { color: #3b82f6; }
+.blue-link {
+    color: #3b82f6
+}
 
 .partner-brand {
     color: #06b6d4;
     font-weight: 900;
     font-size: 1.2rem;
-    margin-bottom: 15px;
+    margin-bottom: 15px
 }
 
 .footer-legal {
     margin-top: 20px;
     font-size: 0.75rem;
-    color: #475569;
+    color: #475569
 }
 
 @media (max-width: 768px) {
     .footer-bottom-grid {
         grid-template-columns: 1fr;
-        gap: 40px;
+        gap: 40px
     }
+}
+
+body {
+    margin-bottom: 0px !important;
 }
